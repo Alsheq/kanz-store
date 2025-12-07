@@ -1,1 +1,1 @@
-# kanz-store
+Kanz empty project structure.
